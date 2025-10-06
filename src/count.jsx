@@ -25,10 +25,12 @@ export default function Counter(){
         <>
 
         {
-            count > 49 && <p style={{color:'red'}}>You score 50</p>
+            count > 49 && <p style={{color:'red'}}>You score 50 and 50</p>
+            
         }
         <p>Count : {count}</p>
         <p>Count Sixes : {six}</p>
+        <p>how are you</p>
 
         <button onClick={handleCount}>Add</button>
         {/* <p>Sixes : {six}</p> */}
